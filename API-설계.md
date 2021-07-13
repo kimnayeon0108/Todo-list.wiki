@@ -96,7 +96,7 @@
 
 ### 카드 수정
 
-- url : /api/todolist/columns/{columnId}/cards/{cardId}
+- url : /api/todolist/columns/cards/{cardId}
 - method : **PUT**
 - request body:
     ```json=
